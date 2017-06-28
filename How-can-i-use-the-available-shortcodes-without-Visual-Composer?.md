@@ -1,0 +1,13 @@
+There are four **shortcodes** available:
+
+* Display all brands: 
+[pwb-all-brands per_page="10" image_size="thumbnail" hide_empty="false" order_by="name" order="ASC" title_position="before"]
+
+* Display brands carousel: 
+[pwb-carousel items="10" items_to_show="5" items_to_scroll="1" image_size="thumbnail" autoplay="true" arrows="true"]
+
+* Display product carousel by brand: 
+[pwb-product-carousel brand="all" products="10" products_to_show="4" products_to_scroll="2" image_size="" items_to_show="2" autoplay="true" arrows="true"]
+
+* Display brands for a specific product: 
+[pwb-brand product_id="5" image_size="thumbnail"]
