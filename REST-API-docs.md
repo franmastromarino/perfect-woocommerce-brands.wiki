@@ -1,5 +1,4 @@
 * WooCommerce REST API PHP Library: https://github.com/woocommerce/wc-api-php
-* Tested on: WordPress 4.9, WooCommerce 3.2.5, Perfect WooCommerce Brands 1.6.0, PHP 7.0.10
 
 ```php
 
