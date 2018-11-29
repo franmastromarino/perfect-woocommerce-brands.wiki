@@ -2,7 +2,7 @@
 ``` php
 /**
  *  This filter is used to allow extra
- *  html tags in brand descriptions
+ *  html tags in the brand descriptions
  */
 add_filter( 'pwb_description_allowed_tags', function( $tags ){
   return $tags . '<iframe>';
