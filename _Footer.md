@@ -1,0 +1,1 @@
+[Perfect WooCommerce Brands](https://es.wordpress.org/plugins/perfect-woocommerce-brands/) is an open source brands plugin built for WooCommerce ❤
