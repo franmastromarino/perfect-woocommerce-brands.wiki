@@ -1,5 +1,3 @@
-# Filter and action hooks
-
 ## Filters:
 ``` php
 /**
