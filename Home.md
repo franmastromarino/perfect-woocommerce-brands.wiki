@@ -1,1 +1,1 @@
-Welcome to the perfect-woocommerce-brands wiki!
+What’s new? The Perfect WooCommerce Brands Wiki is where we place our developer focused documentation. See the links on the right side of the page to navigate!
