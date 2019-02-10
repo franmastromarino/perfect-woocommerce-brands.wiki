@@ -14,3 +14,6 @@ There are five **shortcodes** available:
 
 ### A-Z Listing
 [pwb-az-listing]
+
+### Products by brand
+[products brands="brand-slug,another-brand-slug"]
