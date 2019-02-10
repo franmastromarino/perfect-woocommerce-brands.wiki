@@ -1,18 +1,18 @@
 ## Filters:
 ``` php
- /**
-  *  Allows you to modify the brand base slug
-  */
- add_filter( 'pwb_taxonomy_rewrite', function( $slug ){
-	 return 'brands';
- } );
+/**
+ *  Allows you to modify the brand base slug
+ */
+add_filter( 'pwb_taxonomy_rewrite', function( $slug ){
+  return 'brands';
+} );
  
- /**
-  *  Allows you to modify the 'with_front' argument in taxonomy registration
-  */
- add_filter( 'pwb_taxonomy_with_front', function(){
-	 return false;
- } );
+/**
+ *  Allows you to modify the 'with_front' argument in taxonomy registration
+ */
+add_filter( 'pwb_taxonomy_with_front', function(){
+  return false;
+} );
 
 /**
  *  This filter is used to allow extra
