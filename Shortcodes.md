@@ -1,4 +1,4 @@
-There are five **shortcodes** available:
+Available shortcodes:
 
 ### Display all brands: 
 [pwb-all-brands per_page="10" image_size="thumbnail" hide_empty="false" order_by="name" order="ASC" title_position="before"]
