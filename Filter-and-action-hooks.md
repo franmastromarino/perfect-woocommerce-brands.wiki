@@ -1,4 +1,4 @@
-## Filters:
+## Filters
 ``` php
 /**
  *  Allows you to modify the brand base slug
