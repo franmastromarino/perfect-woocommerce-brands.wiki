@@ -1,6 +1,16 @@
 ## Filters
 ``` php
 /**
+ *  Allows you to customize the carousel arrows (> 1.7.4)
+ */
+add_filter('pwb_carousel_prev', function( $default_arrow ){
+  return '<i class="fas fa-chevron-left"></i>';
+});
+add_filter('pwb_carousel_next', function( $default_arrow ){
+  return '<i class="fas fa-chevron-right"></i>';
+});
+
+/**
  *  Allows you to modify the brand base slug
  */
 add_filter( 'pwb_taxonomy_rewrite', function( $slug ){
