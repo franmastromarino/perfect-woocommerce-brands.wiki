@@ -1,6 +1,13 @@
 ## Filters
 ``` php
 /**
+ *  Allows you to customize the "Brand" tab heading (>= 1.7.6)
+ */
+add_filter( 'woocommerce_product_brand_heading', function( $title ){
+  return 'Custom heading';
+} );
+
+/**
  *  Allows you to customize the dropdown widget placeholder (>= 1.7.4)
  */
 add_filter('pwb_dropdown_placeholder', function( $text ){
