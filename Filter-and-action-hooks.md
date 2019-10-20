@@ -53,6 +53,20 @@ add_filter( 'pwb_widget_brand_filter', function( $brands ){
   foreach( $brands as $key => $brand ) $brands[$key]->name = 'Prefix ' . $brand->name;
   return $brands;
 } );
+
+/**
+ *  Allows you to customize the text before brand links in single product page
+ */
+add_filter('pwb_text_before_brands_links', function( $text ){
+  return 'My perfect Brands';
+});
+
+/**
+ *  Allows you to customize the logo size in brand tab
+ */
+add_filter('pwb_product_tab_brand_logo_size', function( $text ){
+  return 'full';
+});
 ```
 ## Actions
 ``` php
