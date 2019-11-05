@@ -42,7 +42,7 @@
 ### Display product carousel by brand: 
 
 #### Params:
-* **"brand"** _[all / comma separated brand slugs]_
+* **"brand"** _[all / brand slug]_
 * **"products"** _[int]_ Total number of products
 * **"products_to_show"** _[int]_ Number of products per page
 * **"products_to_scroll"** _[int]_ Number of products to scroll each time
@@ -55,7 +55,15 @@
 ***
 
 ### Products of specific brands
-[products brands="brand-slug"]
+
+#### Params:
+* **"brands"** _[comma separated brand slugs]_
+* _Inherited params from the WooCommerce [products] shortcode_
+
+#### Example:
+`[products brands="brand-slug"]`
+
+***
 
 ***
 
