@@ -1,5 +1,4 @@
-### Display all brands: 
-[pwb-all-brands]
+### Display all brands:
 
 #### Params:
 * **"per_page"**: _[int]_ Brands shown at a time per page
@@ -9,15 +8,34 @@
 * **"order"** _[asc / desc]_ Brands order
 * **"title_position"** _[none / before / after]_ Show brand title
 
+#### Example:
+`[pwb-all-brands per_page="10" image_size="thumbnail" hide_empty="false" order_by="name" order="ASC" title_position="before"]`
+
 ***
 
 ### A-Z Listing
-[pwb-az-listing]
+
+#### Params:
+* _None_
+
+#### Example:
+`[pwb-az-listing]`
 
 ***
 
 ### Display brands carousel: 
-[pwb-carousel]
+
+#### Params:
+* **"items"** _[int / featured]_ Number of brands
+* **"items_to_show"** _[int]_ Number of brands per page
+* **"items_to_scroll"** _[int]_ Number of brands to scroll each time
+* **"image_size"** _[thumbnail / medium / large / full / custom size]_ Brand image size
+* **"autoplay"** _[true / false]_ Carousel autoplay
+* **"arrows"** _[true / false]_ Show or not the navigation arrows
+* **"hide_empty"** _[true / false]_ It hides brands that have no products associated
+
+#### Example:
+`[pwb-carousel items="10" items_to_show="5" items_to_scroll="1" image_size="thumbnail" autoplay="true" arrows="true" hide_empty="false"]`
 
 ***
 
