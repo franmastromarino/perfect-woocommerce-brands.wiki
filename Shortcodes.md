@@ -1,4 +1,4 @@
-### Display all brands:
+### Display all brands
 
 Adds to your page a paginated list with all brands and shows the logo for each of them.
 
@@ -27,7 +27,9 @@ Shows a complete list with all non empty brands organized by name. This is perfe
 
 ***
 
-### Display brands carousel: 
+### Display brands carousel
+
+Allows you to show a list with brands in a slider.
 
 #### Params:
 * **"items"** _[int / featured]_ Total number of brands
@@ -43,7 +45,9 @@ Shows a complete list with all non empty brands organized by name. This is perfe
 
 ***
 
-### Display product carousel by brand: 
+### Display product carousel by brand
+
+Shows shop products that are associated to a brand in a slider.
 
 #### Params:
 * **"brand"** _[all / brand slug]_
@@ -60,6 +64,8 @@ Shows a complete list with all non empty brands organized by name. This is perfe
 
 ### Products of specific brands
 
+Shows shop products that are associated to one or more brands. This shortcode extends the default [products] shortcode.
+
 #### Params:
 * **"brands"** _[comma separated brand slugs]_ Show product associated to this brands
 * _Inherited params from the WooCommerce [products] shortcode_
@@ -69,7 +75,9 @@ Shows a complete list with all non empty brands organized by name. This is perfe
 
 ***
 
-### Display brands for a specific product: 
+### Display brands for a specific product
+
+Allows printing brands of a specific product. If "product_id" is empty the shortcode will try to get this value by itself.
 
 #### Params:
 * **"product_id"** _[int / empty]_ Show brands for this product
