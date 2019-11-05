@@ -26,7 +26,7 @@
 ### Display brands carousel: 
 
 #### Params:
-* **"items"** _[int / featured]_ Number of brands
+* **"items"** _[int / featured]_ Total number of brands
 * **"items_to_show"** _[int]_ Number of brands per page
 * **"items_to_scroll"** _[int]_ Number of brands to scroll each time
 * **"image_size"** _[thumbnail / medium / large / full / custom size]_ Brand image size
@@ -40,7 +40,17 @@
 ***
 
 ### Display product carousel by brand: 
-[pwb-product-carousel brand="all"]
+
+#### Params:
+* **"brand"** _[all / comma separated brand slugs]_
+* **"products"** _[int]_ Total number of products
+* **"products_to_show"** _[int]_ Number of products per page
+* **"products_to_scroll"** _[int]_ Number of products to scroll each time
+* **"autoplay"** _[true / false]_ Carousel autoplay
+* **"arrows"** _[true / false]_ Show or not the navigation arrows
+
+#### Example:
+`[pwb-product-carousel brand="all" products="10" products_to_show="5" products_to_scroll="1" autoplay="true" arrows="true"]`
 
 ***
 
