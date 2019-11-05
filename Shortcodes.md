@@ -57,7 +57,7 @@
 ### Products of specific brands
 
 #### Params:
-* **"brands"** _[comma separated brand slugs]_
+* **"brands"** _[comma separated brand slugs]_ Show product associated to this brands
 * _Inherited params from the WooCommerce [products] shortcode_
 
 #### Example:
@@ -65,7 +65,12 @@
 
 ***
 
-***
-
 ### Display brands for a specific product: 
-[pwb-brand product_id="5"]
+
+#### Params:
+* **"product_id"** _[int / empty]_ Show brands for this product
+* **"as_link"** _[true / false]_ Show brand image or a text link
+* **"image_size"** _[thumbnail / medium / large / full / custom size]_ Brand image size
+
+#### Example:
+`[pwb-brand product_id="5" image_size="thumbnail"]`
