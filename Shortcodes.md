@@ -1,5 +1,7 @@
 ### Display all brands:
 
+Adds to your page a paginated list with all brands and shows the logo for each of them.
+
 #### Params:
 * **"per_page"**: _[int]_ Brands shown at a time per page
 * **"image_size"**: _[thumbnail / medium / large / full / custom size]_ Brand image size
@@ -14,6 +16,8 @@
 ***
 
 ### A-Z Listing
+
+Shows a complete list with all non empty brands organized by name. This is perfect for create a "Brands" page in a large store with hundred of brands.
 
 #### Params:
 * _None_
