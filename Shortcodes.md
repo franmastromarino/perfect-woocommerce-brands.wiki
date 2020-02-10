@@ -20,7 +20,7 @@ Adds to your page a paginated list with all brands and shows the logo for each o
 Shows a complete list with all non empty brands organized by name. This is perfect for create a "Brands" page in a large store with hundred of brands.
 
 #### Params:
-* _None_
+* **"only_parents"**: _[true / false]_ If is set to true, it only lists first level brands
 
 #### Example:
 `[pwb-az-listing]`
